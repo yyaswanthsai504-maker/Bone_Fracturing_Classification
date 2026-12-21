@@ -1,0 +1,6 @@
+# Bone Fracture Classification — Review Edition
+Open this folder in PyCharm. Select your existing Python interpreter or install requirements.txt in a new environment. Copy your existing dataset class folders into dataset/. Do not nest the dataset folder twice.
+
+Run check_environment.py, inspect_dataset.py, analyze_dataset.py, validate_images.py and test_data_loader.py. Right-click any test_MODEL.py, then training/train_MODEL.py, then evaluation/evaluate_MODEL.py and choose Run. All training settings are at the top of each training file. No terminal arguments are needed. Each training script contains its own training loop, validation, checkpoint saving and graph generation. All models use the same data loader and split. Run frontend/app.py and open http://127.0.0.1:5000. Stop the server before running another model if needed.
+
+Defaults: 10 epochs, batch size 16, Adam learning rate 0.001, pretrained weights disabled. On CPU, large models may be slow; reduce batch size in the source if needed. Existing checkpoints are compatible with unchanged architectures; retraining overwrites the corresponding checkpoint. Dataset and trained weights are not included. Keep the dataset unchanged across model comparisons; use patient-level splitting if patient IDs are available to avoid leakage. Academic demonstration only, not medical diagnosis.
