@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+dataset/
+saved_models/
+*.pth
+frontend_backup*/
+.env
+gitignore
