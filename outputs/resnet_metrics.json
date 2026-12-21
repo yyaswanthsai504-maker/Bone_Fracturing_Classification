@@ -1,0 +1,92 @@
+{
+  "model": "resnet",
+  "test_accuracy": 0.18972332015810275,
+  "test_loss": 2.3598727265836694,
+  "report": {
+    "Avulsion fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 21.0
+    },
+    "Comminuted fracture": {
+      "precision": 0.14736842105263157,
+      "recall": 0.875,
+      "f1-score": 0.25225225225225223,
+      "support": 32.0
+    },
+    "Compression-Crush fracture": {
+      "precision": 0.38461538461538464,
+      "recall": 0.6818181818181818,
+      "f1-score": 0.4918032786885246,
+      "support": 22.0
+    },
+    "Fracture Dislocation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 24.0
+    },
+    "Greenstick fracture": {
+      "precision": 0.45454545454545453,
+      "recall": 0.25,
+      "f1-score": 0.3225806451612903,
+      "support": 20.0
+    },
+    "Hairline Fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "Impacted fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 24.0
+    },
+    "Intra-articular fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "Longitudinal fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 18.0
+    },
+    "Oblique fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 18.0
+    },
+    "Pathological fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 19.0
+    },
+    "Spiral Fracture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 20.0
+    },
+    "accuracy": 0.18972332015810275,
+    "macro avg": {
+      "precision": 0.0822107716844559,
+      "recall": 0.1505681818181818,
+      "f1-score": 0.08888634800850559,
+      "support": 253.0
+    },
+    "weighted avg": {
+      "precision": 0.08801674713886072,
+      "recall": 0.18972332015810275,
+      "f1-score": 0.10017137196223486,
+      "support": 253.0
+    }
+  }
+}
